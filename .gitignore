@@ -1,0 +1,5 @@
+# Build output and the release archive are never committed; the installer
+# lives on the Releases page.
+*.zip
+*.exe
+*.bak
