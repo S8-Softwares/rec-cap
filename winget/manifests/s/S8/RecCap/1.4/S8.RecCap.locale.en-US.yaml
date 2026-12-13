@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+PackageIdentifier: S8.RecCap
+PackageVersion: 1.4
+PackageLocale: en-US
+Publisher: S8
+PublisherUrl: https://s8-software.pages.dev
+PublisherSupportUrl: https://s8-software.pages.dev/contact
+PackageName: Rec/Cap
+PackageUrl: https://s8-software.pages.dev/rec-cap
+License: Freeware
+LicenseUrl: https://s8-software.pages.dev/rec-cap
+Copyright: © 2026 S8. All rights reserved.
+ShortDescription: Screen recorder for Windows — any window, display or region, as video or image sequences.
+Description: |-
+  Rec/Cap records anything on screen: a single window, a whole display, or a region of one, as H.264 video or a frame-by-frame image sequence. Several sources can record at once, each saved separately. ffmpeg is built into the exe, so there is nothing else to install — no account, no subscription, no background service.
+Tags:
+  - screen-recorder
+  - screen-capture
+  - video
+  - image-sequence
+  - windows
+ReleaseNotes: |-
+  1.4 - Display Adjust: picture bars on the RECORD page for brightness, contrast, saturation, hue and gamma, in the take and in the live preview, with a double click on one bar to put that value back and a card that can be dragged in the window list. The preview keeps the same picture as the file, and the sliders are easier to grab. 1.3 - the title-bar lockup is redrawn sharp at every size: the art is halved first, so the strokes no longer wash out at title-bar height. Rebuilt from the current source. Everything in 1.2 stays: 10-bit colour and 4:4:4 chroma where the encoder supports them, HDR display takes, encoder tuning per card, a start-up self-check, and SDR takes tagged BT.709. One file: ffmpeg is inside the exe. Windows, monitors and regions, as video or image sequences. Several sources at once, each saved separately. One-click update in Settings. Optional stats panel burned into every frame or shown on screen only, in three designs and any corner.
+ReleaseNotesUrl: https://s8-software.pages.dev/rec-cap
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0
