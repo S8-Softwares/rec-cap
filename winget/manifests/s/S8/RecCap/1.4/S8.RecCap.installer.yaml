@@ -18,6 +18,6 @@ ReleaseDate: 2026-12-30
 Installers:
   - Architecture: x64
     InstallerUrl: https://pub-3627ccf61aa04d8b98f6998e00bead5a.r2.dev/RecCap-1.4-win64.zip
-    InstallerSha256: 3D7262BF87023D2A1B58B1DC2325C90139AC7194C826063BE1C4DBD802D8DACF
+    InstallerSha256: D78899B2340B4B83F558076ED2E10514D72E37E3698899B2096A1A2872D4A003
 ManifestType: installer
 ManifestVersion: 1.10.0
