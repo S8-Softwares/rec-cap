@@ -14,10 +14,10 @@ InstallModes:
   - silent
   - silentWithProgress
 UpgradeBehavior: install
-ReleaseDate: 2026-12-13
+ReleaseDate: 2026-12-30
 Installers:
   - Architecture: x64
     InstallerUrl: https://pub-3627ccf61aa04d8b98f6998e00bead5a.r2.dev/RecCap-1.4-win64.zip
-    InstallerSha256: 8D45D93317BA056A50EAA959A19BCC3D3CD8FA314BBB39EA2987E02EAC9A4333
+    InstallerSha256: 3D7262BF87023D2A1B58B1DC2325C90139AC7194C826063BE1C4DBD802D8DACF
 ManifestType: installer
 ManifestVersion: 1.10.0
