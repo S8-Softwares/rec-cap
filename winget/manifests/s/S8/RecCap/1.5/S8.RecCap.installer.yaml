@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+PackageIdentifier: S8.RecCap
+PackageVersion: 1.5
+InstallerLocale: en-US
+Platform:
+  - Windows.Desktop
+MinimumOSVersion: 10.0.0.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: RecCap-1.5-win64\RecCap.exe
+    PortableCommandAlias: reccap
+InstallModes:
+  - silent
+  - silentWithProgress
+UpgradeBehavior: install
+ReleaseDate: 2026-12-31
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://pub-3627ccf61aa04d8b98f6998e00bead5a.r2.dev/RecCap-1.5-win64.zip
+    InstallerSha256: 7C04DAA78D1027377D5C818959EE521B8C15ED0F9AC9A148905A5D983802059C
+ManifestType: installer
+ManifestVersion: 1.10.0

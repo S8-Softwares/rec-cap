@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+PackageIdentifier: S8.RecCap
+PackageVersion: 1.5
+PackageLocale: en-US
+Publisher: S8
+PublisherUrl: https://s8-software.pages.dev
+PublisherSupportUrl: https://s8-software.pages.dev/contact
+PackageName: Rec/Cap
+PackageUrl: https://s8-software.pages.dev/rec-cap
+License: Freeware
+LicenseUrl: https://s8-software.pages.dev/rec-cap
+Copyright: © 2026 S8. All rights reserved.
+ShortDescription: Screen recorder for Windows — any window, display or region, as video or image sequences.
+Description: |-
+  Rec/Cap records anything on screen: a single window, a whole display, or a region of one, as H.264 video or a frame-by-frame image sequence. Several sources can record at once, each saved separately. ffmpeg is built into the exe, so there is nothing else to install — no account, no subscription, no background service.
+Tags:
+  - screen-recorder
+  - screen-capture
+  - video
+  - image-sequence
+  - windows
+ReleaseNotes: |-
+  Version 1.5: display and fullscreen game takes keep the game's own picture. When another window, the desktop, the Alt+Tab screen or the pause screen after focus loss is on the display, the last game picture is held in the take instead of the desktop. Display takes now hand frames to the encoder at a steady pace instead of in bunches with gaps, so they play evenly under encoder load. The live preview follows the window you pick between two windows of the same size, and no longer stops showing frames after switching between recording types and video formats. Take names show the window title again instead of "(inactive)". Rebuilt 21 Dec 2026: fullscreen games record smooth again on Windows 11 24H2 and newer with two displays in Extended mode. Fullscreen windows and display takes now use the window's own capture in both cursor modes, and a true exclusive-fullscreen game falls back to the desktop capture with the pointer drawn in. Rebuilt 20 Dec 2026: the yellow outline now goes away as soon as recording starts, and the Now saving text and loading bar sit higher, clear of the bottom edge. Rebuilt 19 Dec 2026: the status line at the bottom left no longer shows the audio note. Rebuilt 18 Dec 2026: window takes now pull the picture in 1 pixel on the left and right, so the window border and outline do not show at the sides. Rounded corners now use a hard arc of one pixel per degree (57 px radius), so the corners are smooth with no feathering. The ROUND bar in the crop view sets the corner radius from off up to 57 px, and recorded files now carry the rounded corners from every source: transparent in PNG, TGA and TIFF sequences and black in video and JPG. Multi-monitor takes round too, the zoomed view rounds only a real picture corner, and the yellow outline around a monitor stays on screen while it records and is never in the file. A window whose client area is an odd number of pixels wide or tall (File Explorer on a folder, for one) now records clean too: before, every frame after the first could come out torn and rolling. Rebuilt 14 Dec 2026: the crop view no longer draws an outline around the crop box; only the part the crop drops is dimmed. 1.4 - Display Adjust: picture bars on the RECORD page for brightness, contrast, saturation, hue and gamma, in the take and in the live preview, with a double click on one bar to put that value back and a card that can be dragged in the window list. The preview keeps the same picture as the file, and the sliders are easier to grab. 1.3 - the title-bar lockup is redrawn sharp at every size: the art is halved first, so the strokes no longer wash out at title-bar height. Rebuilt from the current source. Everything in 1.2 stays: 10-bit colour and 4:4:4 chroma where the encoder supports them, HDR display takes, encoder tuning per card, a start-up self-check, and SDR takes tagged BT.709. One file: ffmpeg is inside the exe. Windows, monitors and regions, as video or image sequences. Several sources at once, each saved separately. One-click update in Settings. Optional stats panel burned into every frame or shown on screen only, in three designs and any corner.
+ReleaseNotesUrl: https://s8-software.pages.dev/rec-cap
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0
